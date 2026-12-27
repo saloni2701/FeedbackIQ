@@ -1,0 +1,16 @@
+{
+    "python.terminal.useEnvFile": true,
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "database": "feedbackiq",
+            "username": "feedbackiq",
+            "name": "FeedbackIQ local",
+            "password": "feedbackiq"
+        }
+    ]
+}
